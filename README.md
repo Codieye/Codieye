@@ -1,16 +1,14 @@
-## Hi there 👋
+### Cheikhou Ousmane Dieye
 
-<!--
-**Codieye/Codieye** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant-ingénieur en Ingénierie Médicale et Santé (JUNIA, spécialité IMS, promo 2024–2026), en alternance chez Oniris (conception d'orthèses d'avancée mandibulaire sur mesure).
 
-Here are some ideas to get you started:
+**Formation orientée :**
+- 💻 Développement web & mobile, bases de données (SQL)
+- 📊 Data science & deep learning appliqués à la santé (traitement de données de santé, analyse de signal biomédical en Python, systèmes d'information hospitaliers, traçabilité en santé)
+- ⚙️ Ingénierie biomédicale : biomécanique, chaîne d'instrumentation, modélisation des structures (SolidWorks Simulation)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Outils :** Python, SQL, R/RStudio, Power BI
+
+📍 Champs-sur-Marne, France · 🔗 [LinkedIn](https://www.linkedin.com/in/codieye)
+
+*Profil en cours de construction — projets à venir.*
